@@ -7,13 +7,13 @@
 
 The Specification pattern is a design pattern that allows you to encapsulate the logic for querying and filtering entities based on specific criteria. It was first introduced by Eric Evans and Martin Fowler in the book "Domain-Driven Design: Tackling Complexity in the Heart of Software". The pattern is particularly useful in separating the domain logic from data access concerns and ensuring that the domain rules are well-encapsulated and reusable.
 
-The main components of the Specification pattern are:
+## The main components of the Specification pattern are:
 
 1. **Specification Interface/Abstract Class**: This component defines the contract for all concrete specifications. It typically contains a method like IsSatisfiedBy or ToExpression that takes an entity and returns a boolean value or an expression indicating whether the entity meets the specified criteria.
 
 2. **Concrete Specifications**: These are implementations of the Specification interface or abstract class, each representing a specific domain rule or condition. Concrete specifications encapsulate the logic for evaluating whether an entity meets the criteria defined by the specification.
 
-Advantages of the Specification pattern:
+## Advantages of the Specification pattern:
 
 1. **Separation of concerns**: The Specification pattern helps to separate the domain logic from data access concerns, making your codebase more modular and maintainable.
 
@@ -21,7 +21,7 @@ Advantages of the Specification pattern:
 
 3. **Easier testing**: By encapsulating the domain rules in specifications, you can test them in isolation without the need to involve other parts of your application, such as repositories or services.
 
-Example use cases for the Specification pattern:
+## Example use cases for the Specification pattern:
 
 1. **Filtering and querying**: Use specifications to filter and query entities from your data store, such as a database or an in-memory collection. This keeps the domain rules within the domain layer and ensures that repositories and other data access components remain agnostic to the domain logic.
 
