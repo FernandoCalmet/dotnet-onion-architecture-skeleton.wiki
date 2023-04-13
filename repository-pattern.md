@@ -1,8 +1,3 @@
-[![Github][github-shield]][github-url]
-[![Kofi][kofi-shield]][kofi-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-[![Khanakat][khanakat-shield]][khanakat-url]
-
 ## Overview
 The Repository Pattern is a key element in Clean Architecture, aiming to provide a clear separation of concerns and promote maintainability in software systems. This pattern simplifies the data access logic and abstracts the underlying data storage, allowing for easy replacement or modification of the storage mechanism without affecting the rest of the application. In this article, we will discuss what the Repository Pattern is, its benefits, and how to implement it in your .NET projects.
 
@@ -87,12 +82,3 @@ By implementing the Repository Pattern in your Clean Architecture projects, you 
 - **Infrastructure layer**: In the Infrastructure layer, provide concrete implementations of the repository interfaces defined in the Domain layer. These implementations handle the actual data access and can use any data access technology, such as Entity Framework, Dapper, or an external API. The Infrastructure layer is responsible for adapting the data access technology to the repository interfaces defined in the Domain layer.
 
 By using the Repository pattern and organizing it across the Domain and Infrastructure layers, you can create a clean, maintainable, and testable architecture that separates domain logic from data access concerns. This approach ensures that your application remains modular, reusable, and easy to evolve as requirements change or new technologies emerge.
-
-[github-shield]: https://img.shields.io/badge/-@fernandocalmet-%23181717?style=flat-square&logo=github
-[github-url]: https://github.com/fernandocalmet
-[kofi-shield]: https://img.shields.io/badge/-@fernandocalmet-%231DA1F2?style=flat-square&logo=kofi&logoColor=ff5f5f
-[kofi-url]: https://ko-fi.com/fernandocalmet
-[linkedin-shield]: https://img.shields.io/badge/-fernandocalmet-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fernandocalmet
-[linkedin-url]: https://www.linkedin.com/in/fernandocalmet
-[khanakat-shield]: https://img.shields.io/badge/khanakat.com-brightgreen?style=flat-square
-[khanakat-url]: https://khanakat.com
