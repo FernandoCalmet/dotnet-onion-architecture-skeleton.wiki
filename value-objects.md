@@ -1,8 +1,3 @@
-[![Github][github-shield]][github-url]
-[![Kofi][kofi-shield]][kofi-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-[![Khanakat][khanakat-shield]][khanakat-url]
-
 ## Overview
 Value Objects are an essential pattern in Clean Architecture, which aims to provide a clear separation of concerns and promote maintainability in software systems. This pattern is rooted in Domain-Driven Design (DDD) and emphasizes the importance of modeling domain concepts as immutable objects. In this article, we will discuss what Value Objects are, their characteristics, and how to implement them in your .NET projects.
 
@@ -61,12 +56,3 @@ public sealed class EmailAddress : IEquatable<EmailAddress>
 ```
 
 By using Value Objects in your Clean Architecture implementation, you can create a more expressive and maintainable domain model that aligns with your business requirements.
-
-[github-shield]: https://img.shields.io/badge/-@fernandocalmet-%23181717?style=flat-square&logo=github
-[github-url]: https://github.com/fernandocalmet
-[kofi-shield]: https://img.shields.io/badge/-@fernandocalmet-%231DA1F2?style=flat-square&logo=kofi&logoColor=ff5f5f
-[kofi-url]: https://ko-fi.com/fernandocalmet
-[linkedin-shield]: https://img.shields.io/badge/-fernandocalmet-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fernandocalmet
-[linkedin-url]: https://www.linkedin.com/in/fernandocalmet
-[khanakat-shield]: https://img.shields.io/badge/khanakat.com-brightgreen?style=flat-square
-[khanakat-url]: https://khanakat.com
