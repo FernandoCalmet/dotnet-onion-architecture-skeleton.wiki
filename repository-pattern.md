@@ -3,13 +3,13 @@
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Khanakat][khanakat-shield]][khanakat-url]
 
-##Overview
+## Overview
 The Repository Pattern is a key element in Clean Architecture, aiming to provide a clear separation of concerns and promote maintainability in software systems. This pattern simplifies the data access logic and abstracts the underlying data storage, allowing for easy replacement or modification of the storage mechanism without affecting the rest of the application. In this article, we will discuss what the Repository Pattern is, its benefits, and how to implement it in your .NET projects.
 
-##What is the Repository Pattern?
+## What is the Repository Pattern?
 The Repository Pattern is a design pattern that introduces an abstraction layer between the domain layer and the data access layer of an application. It provides a collection-like interface for accessing and manipulating domain objects, hiding the complexities of the data access and storage mechanisms. By using the Repository Pattern, developers can focus on implementing the business logic, while the repository takes care of the data access and storage details.
 
-##Benefits of the Repository Pattern
+## Benefits of the Repository Pattern
 1. **Separation of concerns**: The Repository Pattern separates the data access logic from the domain logic, making the code easier to understand and maintain.
 2. **Abstraction**: The Repository Pattern abstracts the underlying data storage, allowing developers to work with a consistent interface regardless of the storage mechanism used.
 3. **Testability**: By introducing an abstraction layer, the Repository Pattern makes it easier to test the domain logic by mocking the repositories and isolating the data access dependencies.
