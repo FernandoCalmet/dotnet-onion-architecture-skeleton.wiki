@@ -1,9 +1,3 @@
-[![Github][github-shield]][github-url]
-[![Kofi][kofi-shield]][kofi-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-[![Khanakat][khanakat-shield]][khanakat-url]
-
-
 ## Overview
 The Specification Pattern is a powerful technique in Clean Architecture that promotes the separation of concerns and enhances code reusability. It is a pattern rooted in Domain-Driven Design (DDD) and focuses on encapsulating domain-specific rules and criteria in a separate, reusable class. This article will explain the Specification Pattern, its benefits, and how to implement it in your .NET projects.
 
@@ -95,12 +89,3 @@ Keeping Specifications in the Domain layer has the following advantages:
 3. **Easier testing**: Having Specifications in the Domain layer makes it easier to test the domain logic in isolation, without the need to involve other layers, such as Infrastructure or Application. This helps you write more focused and effective unit tests.
 
 Placing Specifications in the Infrastructure or Application layers would couple your domain logic to these layers, making it harder to maintain and evolve your application over time. By keeping Specifications in the Domain layer, you ensure that your application remains modular, maintainable, and adheres to the principles of a clean architecture.
-
-[github-shield]: https://img.shields.io/badge/-@fernandocalmet-%23181717?style=flat-square&logo=github
-[github-url]: https://github.com/fernandocalmet
-[kofi-shield]: https://img.shields.io/badge/-@fernandocalmet-%231DA1F2?style=flat-square&logo=kofi&logoColor=ff5f5f
-[kofi-url]: https://ko-fi.com/fernandocalmet
-[linkedin-shield]: https://img.shields.io/badge/-fernandocalmet-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fernandocalmet
-[linkedin-url]: https://www.linkedin.com/in/fernandocalmet
-[khanakat-shield]: https://img.shields.io/badge/khanakat.com-brightgreen?style=flat-square
-[khanakat-url]: https://khanakat.com
