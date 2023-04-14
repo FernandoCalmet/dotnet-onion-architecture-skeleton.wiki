@@ -5,26 +5,6 @@
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Khanakat][khanakat-shield]][khanakat-url]
 
-## CONTENT
-
-* 🔥 [Description](#description)
-* ⚙️ [Install](#install)
-* 📓 [Summary](#summary)
-* 📄 [License](#license)
-* ⭐️ [Give me a star](#give-me-a-star)
-
-## DESCRIPTION
-
-This project is a DOTNET template skeleton based on onion architecture.
-
-## INSTALL
-
-Clone this repository
-
-```bash
-gh repo clone FernandoCalmet/dotnet-onion-architecture-skeleton
-```
-
 ## SUMMARY
 
 ### Simplifying Software Development
